@@ -1,0 +1,135 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", sans-serif;
+}
+
+/* Corpo da aplicação */
+body {
+  background-color: #000;
+  color: #00eaff;
+}
+
+/* Container principal */
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+}
+
+/* Título principal */
+h1 {
+  font-size: 3rem;
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+}
+
+/* Subtítulos */
+h2 {
+  font-size: 1.8rem;
+  color: #00eaff;
+  text-shadow: 0 0 5px #00eaff;
+}
+
+/* Área de seleção */
+.selecao button {
+  margin: 10px;
+}
+
+/* Botões gerais */
+button {
+  background-color: transparent;
+  border: 2px solid #00eaff;
+  color: #00eaff;
+  padding: 12px 25px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px #00eaff;
+  box-shadow: 0 0 5px #00eaff;
+}
+
+/* Hover neon */
+button:hover {
+  background-color: #00eaff;
+  color: #000;
+  box-shadow: 0 0 15px #00eaff, 0 0 30px #00eaff;
+}
+
+/* Botão sortear destaque */
+.sortear {
+  font-size: 1.5rem;
+  padding: 15px 40px;
+  border: 3px solid #00eaff;
+  box-shadow: 0 0 10px #00eaff, 0 0 25px #00eaff;
+}
+
+/* Conta (principal destaque) */
+.conta {
+  width: 80vw;
+  height: 40vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 3px solid #00eaff;
+  border-radius: 20px;
+
+  box-shadow: 0 0 30px #00eaff, inset 0 0 15px #00eaff;
+
+  margin-top: 20px;
+}
+
+.conta h2 {
+  font-size: 6rem;
+  text-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+}
+
+/* Resposta */
+.resposta {
+  border: 2px dashed #00eaff;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00eaff;
+}
+
+/* Tipo escolhido */
+.tipo-escolhido p {
+  font-size: 1.2rem;
+  text-shadow: 0 0 5px #00eaff;
+}
+
+/* Botão mostrar resposta */
+.mostrar {
+  border-color: #00ffaa;
+  color: #00ffaa;
+  box-shadow: 0 0 10px #00ffaa;
+}
+
+.mostrar:hover {
+  background-color: #00ffaa;
+  color: #000;
+  box-shadow: 0 0 20px #00ffaa;
+}
+
+/* Botão novo desafio */
+.novo {
+  border-color: #ff00c8;
+  color: #ff00c8;
+  box-shadow: 0 0 10px #ff00c8;
+}
+
+.novo:hover {
+  background-color: #ff00c8;
+  color: #000;
+  box-shadow: 0 0 20px #ff00c8;
+}
