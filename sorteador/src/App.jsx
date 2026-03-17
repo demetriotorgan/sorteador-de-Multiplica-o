@@ -1,11 +1,27 @@
 import { useState } from "react";
 import dados from "./data/multiplicacoes.json";
 import "./App.css";
+import { useEffect } from "react";
 
 function App() {
   const [tipo, setTipo] = useState(null);
   const [conta, setConta] = useState(null);
   const [mostrarResposta, setMostrarResposta] = useState(false);
+
+  useEffect(() => {
+  function handleKeyDown(event) {
+    if (event.code === "Space") {
+      event.preventDefault(); // evita scroll da página
+      sortear();
+    }
+  }
+
+  window.addEventListener("keydown", handleKeyDown);
+
+  return () => {
+    window.removeEventListener("keydown", handleKeyDown);
+  };
+}, [tipo]);
 
   function sortear() {
     if (!tipo) {
